@@ -1,0 +1,22 @@
+{
+    "name": "yoya/io_jpegxr",
+    "type": "library",
+    "description": "JPEG XR (TIFF-based container) library",
+    "keywords": ["jpegxr", "jxr", "tiff", "image"],
+    "homepage": "http://pwiki.awm.jp/~yoya/?JPEG_XR",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "yoya",
+            "email": "yoya@awm.jp"
+        }
+    ],
+    "require": {
+        "php": ">=5.4",
+        "yoya/io_bit": "^4.0",
+        "yoya/io_tiff": "^1.1"
+    },
+    "autoload": {
+        "psr-0": { "IO_JPEGXR": "." }
+    }
+}
