@@ -17,8 +17,7 @@ MIT License
 % composer require yoya/io_jpegxr
 ```
 
-It has not been released or registered on Packagist yet. Until then, use it from a git clone.
-Reading JPEG XR needs an IO_TIFF that accepts the JPEG XR version number (0x01BC) (see "Known limitations").
+Reading JPEG XR needs IO_TIFF 1.2.0 or later, which accepts the JPEG XR version number (0x01BC) (Composer installs it).
 
 Run the sample at the top of the project where you installed it with Composer (it loads `vendor/autoload.php` in the current directory).
 
@@ -71,7 +70,6 @@ For the result of `parse` (`byteOrder`, `tiffVersion`, `IFDs`) and the options o
 
 # Known limitations
 
-- Released IO_TIFF (up to 1.1.1) does not accept the version number 0x01BC, and `parse` of JPEG XR stops with the Exception `Unknown TIFF version:0x1bc`. An IO_TIFF that accepts 0x01BC is needed.
 - The names and meanings of JPEG XR tags (0xBC01, ...) are not interpreted.
 - The image data (bitstream) is not interpreted.
 - jpegxrdump.php accepts `-D` and `-S`, but they do nothing.
