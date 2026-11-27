@@ -30,7 +30,12 @@ $jpegfile = $options['f'];
 $jpegdata = file_get_contents($jpegfile);
 
 $jpeg = new IO_JPEGXR();
-$jpeg->parse($jpegdata, true, $sosScan);
+try {
+    $jpeg->parse($jpegdata, true, $sosScan);
+} catch (Exception $e) {
+    fprintf(STDERR, "%s\n", $e->getMessage());
+    exit(1);
+}
 
 $jpeg->dump($opts);
 
