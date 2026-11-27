@@ -9,7 +9,7 @@ if (is_readable('vendor/autoload.php')) {
 $options = getopt("f:hDS");
 
 function usage() {
-    echo "Usage: php jpegdump.php [-h] [-D] [-S] -f <jpegfile>".PHP_EOL;
+    echo "Usage: php jpegxrdump.php [-h] [-D] [-S] -f <jpegxrfile>".PHP_EOL;
 }
 
 if ((isset($options['f']) === false) ||

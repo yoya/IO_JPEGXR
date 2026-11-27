@@ -70,5 +70,12 @@ list($status, $stdout, $stderr) = jpegxrdump('XXXXXXXX');
 check('jpegxrdump broken: exit status', 1, $status);
 check('jpegxrdump broken: message', "Unknown head 6 byte: XXXXXX\n", $stderr);
 
+/*
+ * jpegxrdump.php: usage names the script (it said jpegdump.php)
+ */
+list($status, $stdout, $stderr) = runPHP(array($root.'/sample/jpegxrdump.php'));
+check('jpegxrdump no args: exit status', 1, $status);
+check('jpegxrdump no args: usage', "Usage: php jpegxrdump.php [-h] [-D] [-S] -f <jpegxrfile>\n", $stdout);
+
 echo "passed: $passed, failed: $failed".PHP_EOL;
 exit($failed ? 1 : 0);
