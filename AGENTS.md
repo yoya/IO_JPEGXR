@@ -5,7 +5,7 @@ JPEG XR の TIFF ベースのコンテナ構造 (IFD とタグ) を読む PHP �
 # 互換性
 
 `../IO_*` の中に IO_JPEGXR を使うライブラリは無い (composer.json と require を grep して確認)。利用者は sample/ と外部の人。
-一方、IO_JPEGXR の挙動はほぼ IO_TIFF で決まる。不具合の多くは IO_TIFF 側で直すことになるので、その場合は IO_TIFF の CLAUDE.md に従う。
+一方、IO_JPEGXR の挙動はほぼ IO_TIFF で決まる。不具合の多くは IO_TIFF 側で直すことになるので、その場合は IO_TIFF の AGENTS.md に従う。
 
 - JPEG XR を読むには、ヘッダのバージョン番号 0x01BC を受け付ける IO_TIFF が要る。IO_TIFF は 1.2.0 から受け付ける (1.1.1 までは受け付けない)。
 - 既存の挙動を変える修正は、依存側 (`../IO_*`) と sample/ での使われ方を grep で確かめてから行う。
